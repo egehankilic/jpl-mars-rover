@@ -2,8 +2,8 @@
 Durch diesen Abschnitt wird die Inbetriebnahme des Rovers und die dazu nötigen Schritte beschrieben.   
 ## Hotspot Erstellen
 Um den Respberry Pi des Rovers über SSH anzusteuern, muss ein Hotspot mit den folgenden Daten erstellt werden:
-      SSID/Name: MarsNet
-      Passwort: MarsRover
+      SSID/Name: (nicht öffentlich)
+      Passwort: (nicht öffentlich)
   - Während unserer Arbeit hat es sich als stabiler erwiesen, den **Hotspot über ein seperates Samrtphone** statt den Cleint Rechner zu öffnen.   
   - Um die **IP Addresse des Pis** für die erste SSH Verbindung zu erhalten, kann dies jedoch ein **Hotspot über Windows** liefern.
 
@@ -28,17 +28,17 @@ Nachdem sich der PI mit dem Hotspot verbunden hat und im Netz sichtbar ist, werd
 Falls die IP Addresse des PIs bekannt ist, zb durch Auslesen über den Windows Hotspot, erfolgt die erste Verbindung wie folgt:
  
       ssh rover@IP-des-Pis
-      Passwort: mars
+      Passwort: (nicht öffentlich)
 ### 2. Über MacOs, mittels .local
 Falls die IP noch nicht bekannt ist, unterstüzt MacOS Bonjour:
 
       ssh rover@marsrover.local
-      Passwort: mars
+      Passwort: (nicht öffentlich)
 ### 3. Nach erfolgreicher Anmeldung
 Nach erfolgreicher Erstanmeldung dann über:
    
       ssh rover@marsrover
-      Passwort: mars
+      Passwort: (nicht öffentlich)
 ## Rover steuern
 Nach Befolgen dieser Schritten kann der Rover mit dem Controller gesteuert werden. Siehe hierfür [Tastenbelegung](./README.md?ref_type=heads&plain=0#controller-belegung)
 
